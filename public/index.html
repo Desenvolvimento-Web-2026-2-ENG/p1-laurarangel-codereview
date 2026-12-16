@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Laboratórios de Engenharia</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div id="cabecalho">
+    <div class="logo-texto">Painel de Laboratórios de Engenharia</div>
+    <div class="navegacao">
+      <a href="/">Painel</a>
+      <a href="/info">Informações</a>
+      <a href="/api/equipamentos">Dados JSON</a>
+    </div>
+  </div>
+
+  <div id="principal">
+    <div class="bloco-form">
+      <div class="titulo-secao">Registrar Equipamento</div>
+      <div id="form-equipamento">
+        <div class="grupo-campo">
+          <span>Nome do Equipamento:</span>
+          <input type="text" id="campo-nome" placeholder="Ex.: Fonte Assimétrica 30V">
+        </div>
+
+        <div class="grupo-campo">
+          <span>Laboratório:</span>
+          <input type="text" id="campo-lab" placeholder="Ex.: Lab. Automação">
+        </div>
+
+        <div class="grupo-campo">
+          <span>E-mail do Responsável:</span>
+          <input type="text" id="campo-responsavel" placeholder="prof@instituicao.edu.br">
+        </div>
+
+        <div class="botao-salvar" id="btn-registrar">Registrar Equipamento</div>
+      </div>
+    </div>
+
+    <div class="bloco-inventario">
+      <div class="titulo-secao">Equipamentos Cadastrados</div>
+      <div id="lista-equipamentos" class="grid-labs"></div>
+    </div>
+  </div>
+</body>
+</html>

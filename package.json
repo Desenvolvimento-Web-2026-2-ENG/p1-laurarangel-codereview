@@ -1,0 +1,9 @@
+{
+  "name": "base-p1-codereview-b",
+  "version": "1.0.0",
+  "description": "Projeto-base Versão B (Painel de Laboratórios de Engenharia) para avaliação P1 de Code Review",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
