@@ -16,10 +16,10 @@
 - **Diagnóstico e Impacto:** A rota /api/equipamentos retorna os dados dos equipamentos utilizando JSON.stringify(), porém define o cabeçalho Content-Type como text/html; charset=utf-8.
 - Isso representa uma inconsistência entre o tipo de conteúdo declarado pelo servidor e o formato real da resposta. O cabeçalho correto deveria ser application/json; charset=utf-8, permitindo que clientes HTTP identifiquem adequadamente o conteúdo recebido.
 - 
-- **Evidência:** `![Descrição](./evidencias/evidencia-01.png)` ou saída de texto do terminal/DevTools.
+- **Evidência:** `![Evidencia no terminal normal](./evidencias/Contente-TypeEmTXTBarraHTML.png)` `![Evidencia no navegador](./evidencias/.Contente-TypeEmTXTBarraHTML2png)` 
 - **Correção Proposta:**
 ```javascript
-// Insira aqui o trecho de código corrigido
+   res.writeHead(200, { 'Content-Type': 'application/json; charset=utf-8' });
 ```
 
 ---
