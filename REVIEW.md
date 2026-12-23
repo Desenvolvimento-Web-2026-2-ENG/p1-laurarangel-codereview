@@ -25,10 +25,27 @@
 
 ---
 
-## Apontamento 2 — [Título curto do problema]
-- **Arquivo e Linha:** 
-- **Eixo Temático:** 
-- **Severidade:** 
+## Apontamento 2 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
+- **Diagnóstico e Impacto:** A função enviarArquivo() é responsável por ler e entregar arquivos estáticos ao navegador. Quando ocorre um erro na leitura do arquivo, o servidor responde com o status "200 OK" mesmo não conseguindo entregar o arquivo.
+- O que deveria ser feito era um "404 Not Found"
+- **Evidência:**![Evidencia 200 OK sem pedir arquivo](./evidencias/servidorRespondendoCom200OK.png)
+-  Terminal: "[...] Transfer-Encoding: chunked
+
+Arquivo solicitado não existe."
+- **Correção Proposta:**
+```text
+// Insira aqui o trecho de código corrigido
+```
+
+---
+
+## Apontamento 3 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
 - **Diagnóstico e Impacto:** 
 - **Evidência:** 
 - **Correção Proposta:**
@@ -38,4 +55,70 @@
 
 ---
 
-*(Duplique o bloco acima para todos os demais apontamentos encontrados.)*
+
+## Apontamento 4 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
+- **Diagnóstico e Impacto:** 
+- **Evidência:** 
+- **Correção Proposta:**
+```text
+// Insira aqui o trecho de código corrigido
+```
+
+---
+
+## Apontamento 5 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
+- **Diagnóstico e Impacto:** 
+- **Evidência:** 
+- **Correção Proposta:**
+```text
+// Insira aqui o trecho de código corrigido
+```
+
+---
+
+
+## Apontamento 6 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
+- **Diagnóstico e Impacto:** 
+- **Evidência:** 
+- **Correção Proposta:**
+```text
+// Insira aqui o trecho de código corrigido
+```
+
+---
+
+
+## Apontamento 7 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
+- **Diagnóstico e Impacto:** 
+- **Evidência:** 
+- **Correção Proposta:**
+```text
+// Insira aqui o trecho de código corrigido
+```
+
+---
+
+## Apontamento 8 — Tratamento incorreto de erros na leitura de arquivos
+- **Arquivo e Linha:**  `server.mjs` (linha 69) 
+- **Eixo Temático:**(WEB) 
+- **Severidade:** (Moderada)
+- **Diagnóstico e Impacto:** 
+- **Evidência:** 
+- **Correção Proposta:**
+```text
+// Insira aqui o trecho de código corrigido
+```
+
+---
